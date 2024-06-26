@@ -4,26 +4,26 @@ Unmasked Crime és un joc de misteri ambientat a la Unió Soviètica durant la G
 
 **ii. Descripció del Disseny del Joc**
 
-El joc presenta una atmosfera obscura i opressiva, capturant l'essència de la URSS de l'època, amb detalls històrics i visuals que transporten el jugador a un ambient intensament immersiu. La jugabilitat es centra en la investigació i la resolució de misteris, oferint múltiples camins per descobrir la veritat a través d'exploracions detallades i interaccions amb personatges complexos.
+El joc presenta una atmosfera obscura i opressiva. La jugabilitat es centra en la investigació i la resolució de misteris, oferint múltiples camins a escollir i interaccions amb personatges.
 
-iii. Descripció de les Parts més Rellevants de la Implementació
+**iii. Descripció de les Parts més Rellevants de la Implementació**
 
 Les principals característiques de la implementació inclouen:
 
-Exploració Detallada: El jugador podrà explorar diverses localitzacions a la URSS, des de les calaixeres de Moscou fins a presons aïllades, cercant pistes i revelant secrets amagats.
+Exploració Detallada: El jugador podrà explorar una sala amb diverses cel·les, una de les quals és on ha tingut lloc la mort del polític.
 
-Investigació i Resolució de Puzzles: Mitjançant l'ús de la deducció i la recollida d'evidències clau, el jugador resoldrà acudits que esdevenen crucials per descobrir la veritat darrere del cas.
+Investigació i resolució de puzzles: Mitjançant l'ús de la deducció i la recollida d'evidències clau, el jugador haurà de prendre una decisió que determinarà el final de la història.
 
-Interacció amb Personatges Complexos: Durant la investigació, el jugador es trobarà amb diversos personatges amb motius propis i secrets ocults, alguns dels quals poden convertir-se en aliats crucials o enemics perillosos.
+Interacció amb personatges: Durant la investigació, el jugador es trobarà amb personatges i podrà obtenir informació d'ells.
 
 iv. Conclusions i Problemes Trobats
 
-Durant el desenvolupament del joc, s'han identificat diversos reptes, com ara l'equilibri entre la narrativa rica en detalls històrics i la jugabilitat emocionant. Les decisions del jugador han requerit un balanç delicat per assegurar que cada elecció afecti significativament el desenvolupament de la trama sense perdre la cohesió de l'ambient.
+Durant el desenvolupament del joc, s'han identificat diversos reptes, com ara la implementació del logo dins les escenes de Phaser o el guardat i carregat de partida.
 
 v. Manual d'Usuari
 
-Objectiu del Joc: El teu objectiu com a investigador és descobrir la veritat darrere de la mort del polític de l'oposició a la URSS. Utilitza les teves habilitats de deducció, recull d'evidències i interaccions amb personatges per progressar en la investigació.
+Objectiu del Joc: L'objectiu del jugador és formular una hipòtesi que coincideixi amb els fets succeïts, depenent de la hipòtesi generada hi haurà un final o altre. Recull les claus repartides per la sala per poder generar la hipòtesi.
 
-Utilitza les tecles de direcció per moure't pel món del joc.
-Interacciona amb objectes i personatges mitjançant el clic del ratolí o les tecles d'acció designades.
-Accedeix al teu inventari per revisar les pistes i objectes que has recollit.
+Utilitza les tecles WASD per moure't.
+Apropa't als NPCs per obtenir informació sobre on estan localitzades les claus.
+A la part inferior de la pantalla hi ha l'inventari del personatge, on s'aniran guardant les claus recollides.
